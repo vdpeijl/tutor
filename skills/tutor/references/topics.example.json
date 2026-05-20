@@ -1,0 +1,38 @@
+{
+  "c": {
+    "name": "C programming",
+    "memory_key": "c",
+    "focus": [
+      "pointers",
+      "const correctness",
+      "memory layout",
+      "compilation model",
+      "undefined behavior",
+      "manual debugging"
+    ],
+    "common_misconceptions": [
+      "confusing pointer constness with pointee constness",
+      "treating arrays and pointers as identical",
+      "assuming uninitialized memory has a safe value",
+      "missing ownership and lifetime implications in function signatures"
+    ]
+  },
+  "node": {
+    "name": "Node.js",
+    "memory_key": "node",
+    "focus": [
+      "event loop",
+      "async control flow",
+      "streams",
+      "module systems",
+      "package design",
+      "debugging services"
+    ],
+    "common_misconceptions": [
+      "assuming async functions run in parallel by default",
+      "confusing microtasks with timers",
+      "ignoring backpressure in streams",
+      "treating CommonJS and ESM interop as transparent"
+    ]
+  }
+}
