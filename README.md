@@ -5,19 +5,19 @@ Reusable Agent Skill for topic-based tutoring with structured learner memory.
 This repo is structured for the Vercel Labs skills CLI:
 
 ```sh
-npx skills add /home/robbin/dev/tutor
+npx skills add vdpeijl/tutor
 ```
 
 List available skills without installing:
 
 ```sh
-npx skills add /home/robbin/dev/tutor --list
+npx skills add vdpeijl/tutor --list
 ```
 
 Install globally for Codex:
 
 ```sh
-npx skills add /home/robbin/dev/tutor --skill tutor --agent codex --global
+npx skills add vdpeijl/tutor --skill tutor --agent codex --global
 ```
 
 Do not run a project-local install from inside this source repo, such as:
@@ -26,7 +26,7 @@ Do not run a project-local install from inside this source repo, such as:
 npx skills add . --skill tutor
 ```
 
-That can install into `./.agents/skills/` and replace `./skills/tutor` with a symlink, which destroys the local source copy. Use `--global` from this repo, or install project-locally from a separate consumer project.
+That can install into `./.agents/skills/` and replace `./skills/tutor` with a symlink, which destroys the local source copy. Use the GitHub source for installs, or install project-locally from a separate consumer project.
 
 Verify the install:
 
